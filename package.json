@@ -28,5 +28,8 @@
     "dist",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "overrides": {
+    "vite": "8.1.7"
+  }
 }
